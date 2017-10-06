@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="17.942091mm"
+   height="21.473005mm"
+   viewBox="0 0 17.942091 21.473005"
+   version="1.1"
+   id="svg341"
+   inkscape:version="0.92.1 r15371"
+   sodipodi:docname="DC_motor.svg">
+  <defs
+     id="defs335" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="24.807939"
+     inkscape:cy="-108.18796"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="958"
+     inkscape:window-height="1191"
+     inkscape:window-x="-8"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata338">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-80.296977,-97.571211)">
+    <g
+       transform="translate(-75.388823,0.2338961)"
+       id="g333">
+      <path
+         inkscape:connector-curvature="0"
+         d="m 173.49539,108.02661 a 8.8198938,8.8198938 0 0 1 -8.8199,8.81989 8.8198938,8.8198938 0 0 1 -8.81989,-8.81989 8.8198938,8.8198938 0 0 1 8.81989,-8.819893 8.8198938,8.8198938 0 0 1 8.8199,8.819893 z M 160.91618,97.469815 v 2.585365 a 8.8198938,8.8198938 0 0 0 -5.09788,7.98505 8.8198938,8.8198938 0 0 0 5.09788,7.98504 v 2.65255 h 7.37681 v -2.62258 a 8.8198938,8.8198938 0 0 0 5.16506,-8.01501 8.8198938,8.8198938 0 0 0 -5.16506,-8.01708 v -2.553335 z"
+         style="fill:#000000;fill-opacity:0.03921569;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="path5227-5" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222223px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="82.220016"
+       y="108.97482"
+       id="text5193-07"><tspan
+         sodipodi:role="line"
+         id="tspan5191-3"
+         x="82.220016"
+         y="108.97482"
+         style="font-size:2.82222223px;stroke-width:0.26458332">DC Motor</tspan></text>
+  </g>
+</svg>
