@@ -8,4 +8,4 @@ And I want to tell you so much, I love you*
 
 * [Labs](labs/labs)
 
-[[/images/PC_based_setup.svg]]
+![sss](/images/PC_based_setup.svg)
