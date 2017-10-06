@@ -1,3 +1,3 @@
 Welcome to the flying-gizmo wiki!
 
-[[Dunkers_kulturhus.jpg]]
+[[images/Dunkers_kulturhus.jpg]]
